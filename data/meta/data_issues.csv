@@ -829,6 +829,7 @@ NSE SOTL,warn,missing dates,2009-05-18,"1 trading days without a row (first 2009
 NSE SOUTHWEST,warn,missing dates,2018-04-24,"53 trading days without a row (first 2018-04-24, last 2019-07-30)"
 NSE SPCENET,warn,missing dates,2017-06-20,"641 trading days without a row (first 2017-06-20, last 2022-06-17)"
 NSE SPECTRUM,warn,missing dates,2018-10-12,"971 trading days without a row (first 2018-10-12, last 2024-03-07)"
+NSE SPECTSTM,warn,missing dates,2026-11-30,"1 trading days without a row (first 2026-11-30, last 2026-11-30)"
 NSE SPELS,warn,missing dates,2026-11-03,"5 trading days without a row (first 2026-11-03, last 2026-11-08)"
 NSE SPIC,warn,missing dates,2009-05-18,"1 trading days without a row (first 2009-05-18, last 2009-05-18)"
 NSE SPLIL,warn,missing dates,2009-04-29,"174 trading days without a row (first 2009-04-29, last 2015-05-27)"
@@ -1638,6 +1639,7 @@ NSE ENGINERSIN (adjusted),warn,unexplained jump,2007-10-26,close moved 20.0% (to
 NSE ENGINERSIN (adjusted),warn,unexplained jump,2010-05-06,close moved 20.0% (to 230.65)
 NSE ENIL (adjusted),warn,unexplained jump,2007-06-26,close moved 20.0% (to 506.3)
 NSE ENIL (adjusted),warn,unexplained jump,2009-04-08,close moved 20.0% (to 146.8)
+NSE ENNATURE (adjusted),warn,unexplained jump,2026-12-01,close moved 20.0% (to 189.3)
 NSE ESCORTS (adjusted),warn,unexplained jump,2008-01-21,close moved 20.7% (to 104.8)
 NSE EUROTEXIND (adjusted),warn,unexplained jump,2007-12-24,close moved 20.1% (to 44.55)
 NSE EUROTEXIND (adjusted),warn,unexplained jump,2007-12-26,close moved 20.1% (to 53.5)
@@ -3339,6 +3341,7 @@ NSE NIFTY50 USD,warn,bad candle,2026-08-18,O 8801.95 H 8996.4 L 8748.7 C 8747.45
 NSE NIFTY50 USD,warn,bad candle,2026-08-27,O 8790.8 H 8938.7 L 8737.6 C 8736.59
 NSE NIFTY50 USD,warn,bad candle,2026-09-15,O 8485.25 H 8774.55 L 8348.0 C 8347.84
 NSE NIFTY50 USD,warn,bad candle,2026-11-06,O 8999.85 H 9234.6 L 8919.5 C 9234.97
+NSE NIFTY50 USD,warn,bad candle,2026-11-30,O 9542.0 H 9762.05 L 9542.0 C 9814.68
 NSE NIFTY50 USD,warn,missing dates,2024-01-01,"3 trading days without a row (first 2024-01-01, last 2025-09-05)"
 NSE NIFTY 100,warn,bad candle,2009-05-18,O 3833.6 H 4078.25 L 3833.6 C 4087.3
 NSE NIFTY 10 YR BENCHMARK G-SEC,warn,bad candle,2016-06-20,O 1457.43 H 1457.43 L 1453.36 C 1458.75
@@ -3439,4 +3442,3 @@ NSE DVL,warn,corporate action not seen in prices,2021-08-05,bonus 1:2: no matchi
 NSE GULFPETRO,warn,corporate action not seen in prices,2013-07-09,bonus 23:19: no matching price change near the ex-date
 NSE ORIENTPPR,warn,corporate action without factor,2007-06-08,rights: rights without issue price
 NSE PRAXIS,warn,corporate action without factor,2026-11-18,rights: rights without issue price
-NSE PHOENIXLTD,warn,close differs from BSE,2026-11-30,"NSE 2331.6, BSE 2260.95 (-3.03 %)"

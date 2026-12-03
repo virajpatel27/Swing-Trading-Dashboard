@@ -769,6 +769,7 @@ FLUOROCHEM,Gujarat Fluorochemicals Limited,INE09N301011,EQ,2019-10-16,Chemicals,
 FMGOETZE,Federal-Mogul Goetze (India) Limited.,INE529A01010,EQ,1995-02-08,,False,FMGOETZE
 FMNL,Future Market Networks Limited,INE360L01017,EQ,2010-12-31,,False,FMNL
 FOCUS,Focus Lighting and Fixtures Limited,INE593W01028,EQ,2021-11-24,,False,FOCUS
+FOODLINK,Foodlink F&B Holdings (India) Limited,INE0PJD01021,EQ,2026-12-03,,False,FOODLINK
 FOODSIN,Foods & Inns Limited,INE976E01023,EQ,2021-11-16,,False,FOODSIN
 FORCEMOT,FORCE MOTORS LTD,INE451A01017,EQ,2024-02-14,Automobile and Auto Components,True,FORCEMOT
 FORTIS,Fortis Healthcare Limited,INE061F01013,EQ,2007-05-09,Healthcare,True,FORTIS
@@ -924,7 +925,7 @@ HALEOSLABS,HALEOS LABS LIMITED,INE320X01016,EQ,2017-08-17,,False,HALEOSLABS
 HAMPTON,Hampton Sky Realty Limited,INE299D01022,BZ,2026-08-17,,False,HAMPTON
 HAPPSTMNDS,Happiest Minds Technologies Limited,INE419U01012,EQ,2020-09-17,,False,HAPPSTMNDS
 HAPPYFORGE,Happy Forgings Limited,INE330T01021,EQ,2023-12-27,,False,HAPPYFORGE
-HARDWYN,Hardwyn India Limited,INE626Z01029,EQ,2022-04-12,,False,HARDWYN
+HARDWYN,Hardwyn India Limited,INE626Z01029,BE,2022-04-12,,False,HARDWYN
 HARIOMPIPE,Hariom Pipe Industries Limited,INE00EV01017,EQ,2022-04-13,,False,HARIOMPIPE
 HARRMALAYA,Harrisons  Malayalam Limited,INE544A01019,EQ,1995-02-08,,False,HARRMALAYA
 HARSHA,Harsha Engineers International Limited,INE0JUS01029,EQ,2022-09-26,,False,HARSHA
@@ -1165,7 +1166,7 @@ JKIL,J.Kumar Infraprojects Limited,INE576I01022,EQ,2008-02-12,,False,JKIL
 JKIPL,Jinkushal Industries Limited,INE1FF001016,EQ,2025-10-03,,False,JKIPL
 JKLAKSHMI,JK Lakshmi Cement Limited,INE786A01032,EQ,2006-06-19,,False,JKLAKSHMI
 JKPAPER,JK Paper Limited,INE789E01012,EQ,2005-06-16,,False,JKPAPER
-JKSHAH,J.K.Shah Commerce Education Limited,INE2OD001016,BE,2026-11-18,,False,JKSHAH
+JKSHAH,J.K.Shah Commerce Education Limited,INE2OD001016,EQ,2026-11-18,,False,JKSHAH
 JKTYRE,JK Tyre & Industries Limited,INE573A01042,EQ,2007-03-19,Automobile and Auto Components,True,JKTYRE
 JLHL,Jupiter Life Line Hospitals Limited,INE682M01020,EQ,2023-09-18,,False,JLHL
 JMA,Jullundur Motor Agency (Delhi) Limited,INE412C01023,EQ,2015-03-16,,False,JMA
@@ -2350,7 +2351,7 @@ TEJASNET,Tejas Networks Limited,INE010J01012,EQ,2017-06-27,Telecommunication,Tru
 TEMBO,Tembo Global Industries Limited,INE869Y01028,EQ,2021-04-23,,False,TEMBO
 TEMPSENS,Tempsens Instruments (India) Limited,INE1KZI01025,EQ,2026-08-28,,False,TEMPSENS
 TENNIND,Tenneco Clean Air India Limited,INE19RI01016,EQ,2025-11-19,Automobile and Auto Components,True,TENNIND
-TERAI,Terai Tea Company Limited,INE390D01011,EQ,2026-08-17,,False,TERAI
+TERAI,Terai Tea Company Limited,INE390D01011,BE,2026-08-17,,False,TERAI
 TERASOFT,Tera Software Limited,INE482B01010,BE,2016-12-29,,False,TERASOFT
 TEXINFRA,Texmaco Infrastructure & Holdings Limited,INE435C01024,EQ,2004-09-09,,False,TEXINFRA
 TEXMOPIPES,Texmo Pipes and Products Limited,INE141K01013,EQ,2010-03-10,,False,TEXMOPIPES

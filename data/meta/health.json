@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-07 12:00",
+ "checked_at": "2026-12-07 18:32",
  "instruments": 8269,
  "by_group": {
   "delivery NSE": 2655,
@@ -11,5 +11,5 @@
  "rows": 20008851,
  "newest_date": "2026-12-07",
  "errors": 0,
- "warnings": 3481
+ "warnings": 3448
 }

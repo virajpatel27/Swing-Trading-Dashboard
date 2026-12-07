@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07 11:58",
+ "generated_at": "2026-12-07 18:29",
  "disclaimer": "Educational purpose only, not investment advice.",
  "levels": "NSE classification: sector -> industry -> stocks",
  "sectors": [
@@ -2380,15 +2380,15 @@
     },
     {
      "industry": "IT - Hardware",
-     "stocks": 11,
-     "chg_1d": 0.09,
-     "chg_1w": 2.84,
+     "stocks": 12,
+     "chg_1d": -0.16,
+     "chg_1w": 1.94,
      "chg_1m": 0.38,
      "chg_3m": -8.52,
      "chg_6m": 3.48,
      "chg_1y": -14.23,
-     "pct_above_ema50": 45.5,
-     "pct_above_ema200": 45.5,
+     "pct_above_ema50": 41.7,
+     "pct_above_ema200": 41.7,
      "avg_rs_rating": 60.4,
      "constituents": [
       "PANACHE",
@@ -2401,7 +2401,8 @@
       "NELCO",
       "HCL-INSYS",
       "TVSELECT",
-      "MOSCHIP"
+      "MOSCHIP",
+      "CEREBRAINT"
      ],
      "momentum": 0.667,
      "momentum_rank": 5
@@ -2538,24 +2539,6 @@
      ],
      "momentum": 0.167,
      "momentum_rank": 8
-    },
-    {
-     "industry": "Unclassified",
-     "stocks": 1,
-     "chg_1d": -4.86,
-     "chg_1w": -21.78,
-     "chg_1m": null,
-     "chg_3m": null,
-     "chg_6m": null,
-     "chg_1y": null,
-     "pct_above_ema50": 0.0,
-     "pct_above_ema200": 0.0,
-     "avg_rs_rating": null,
-     "constituents": [
-      "CEREBRAINT"
-     ],
-     "momentum": null,
-     "momentum_rank": 10
     }
    ],
    "momentum": 0.591,

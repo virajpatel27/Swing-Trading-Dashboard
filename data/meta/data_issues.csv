@@ -110,6 +110,7 @@ NSE AVTNPL,warn,missing dates,2007-04-02,"28 trading days without a row (first 2
 NSE AXISCADES,warn,missing dates,2008-12-02,"12 trading days without a row (first 2008-12-02, last 2014-03-22)"
 NSE BAFNAPH,warn,missing dates,2020-04-17,"168 trading days without a row (first 2020-04-17, last 2025-04-09)"
 NSE BAJAJFINSV,warn,missing dates,2009-05-18,"1 trading days without a row (first 2009-05-18, last 2009-05-18)"
+NSE BAJAJNIV,warn,missing dates,2008-06-12,"33 trading days without a row (first 2008-06-12, last 2026-10-30)"
 NSE BAJFINANCE,warn,missing dates,2009-05-18,"1 trading days without a row (first 2009-05-18, last 2009-05-18)"
 NSE BALAMINES,warn,missing dates,2007-04-10,"12 trading days without a row (first 2007-04-10, last 2009-05-18)"
 NSE BALAXI,warn,missing dates,2015-12-04,"528 trading days without a row (first 2015-12-04, last 2019-03-25)"

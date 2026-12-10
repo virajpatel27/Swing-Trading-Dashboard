@@ -495,7 +495,7 @@ NSE KSOLVES,warn,missing dates,2020-07-23,"69 trading days without a row (first 
 NSE LADDERUP,warn,missing dates,2026-10-08,"6 trading days without a row (first 2026-10-08, last 2026-12-03)"
 NSE LAGNAM,warn,missing dates,2018-11-13,"296 trading days without a row (first 2018-11-13, last 2021-09-17)"
 NSE LAHOTIOV,warn,missing dates,2026-07-14,"2 trading days without a row (first 2026-07-14, last 2026-07-27)"
-NSE LAKPRE,warn,missing dates,2008-05-29,"650 trading days without a row (first 2008-05-29, last 2026-11-03)"
+NSE LAKPRE,warn,missing dates,2008-05-29,"652 trading days without a row (first 2008-05-29, last 2026-12-09)"
 NSE LAKSHMIMIL,warn,missing dates,2009-11-16,"2995 trading days without a row (first 2009-11-16, last 2026-09-10)"
 NSE LAL,warn,missing dates,2023-09-25,"1 trading days without a row (first 2023-09-25, last 2023-09-25)"
 NSE LANCER,warn,missing dates,2023-05-02,"818 trading days without a row (first 2023-05-02, last 2026-08-14)"
@@ -859,7 +859,7 @@ NSE SUMMITSEC,warn,missing dates,2013-04-15,"6 trading days without a row (first
 NSE SUNDARMFIN,warn,missing dates,2009-05-18,"1 trading days without a row (first 2009-05-18, last 2009-05-18)"
 NSE SUNDRMBRAK,warn,missing dates,2007-03-30,"29 trading days without a row (first 2007-03-30, last 2014-02-10)"
 NSE SUNDROP,warn,missing dates,2009-05-18,"1 trading days without a row (first 2009-05-18, last 2009-05-18)"
-NSE SUNLOC,warn,missing dates,2026-08-19,"8 trading days without a row (first 2026-08-19, last 2026-12-03)"
+NSE SUNLOC,warn,missing dates,2026-08-19,"9 trading days without a row (first 2026-08-19, last 2026-12-09)"
 NSE SUPERSPIN,warn,missing dates,2009-01-20,"51 trading days without a row (first 2009-01-20, last 2014-10-29)"
 NSE SUPRAJIT,warn,missing dates,2008-08-19,"24 trading days without a row (first 2008-08-19, last 2009-05-18)"
 NSE SUPREMEENG,warn,missing dates,2018-10-03,"342 trading days without a row (first 2018-10-03, last 2026-02-06)"
@@ -956,7 +956,7 @@ NSE VAKRANGEE,warn,missing dates,2009-05-18,"1 trading days without a row (first
 NSE VARDHACRLC,warn,missing dates,2009-05-18,"1 trading days without a row (first 2009-05-18, last 2009-05-18)"
 NSE VARDMNPOLY,warn,missing dates,2008-07-14,"34 trading days without a row (first 2008-07-14, last 2023-07-21)"
 NSE VASCONEQ,warn,missing dates,2012-05-31,"5 trading days without a row (first 2012-05-31, last 2015-05-14)"
-NSE VASUPRADA,warn,missing dates,2026-08-19,"28 trading days without a row (first 2026-08-19, last 2026-12-04)"
+NSE VASUPRADA,warn,missing dates,2026-08-19,"29 trading days without a row (first 2026-08-19, last 2026-12-09)"
 NSE VASWANI,warn,missing dates,2013-07-10,"185 trading days without a row (first 2013-07-10, last 2020-04-22)"
 NSE VCL,warn,missing dates,2020-01-28,"308 trading days without a row (first 2020-01-28, last 2024-08-30)"
 NSE VEEDOL,warn,missing dates,2007-01-25,"13 trading days without a row (first 2007-01-25, last 2009-01-29)"
@@ -2094,7 +2094,8 @@ NSE KANORICHEM (adjusted),warn,unexplained jump,2009-06-03,close moved 20.1% (to
 NSE KANORICHEM (adjusted),warn,unexplained jump,2009-09-22,close moved 20.0% (to 38.65)
 NSE KANORICHEM (adjusted),warn,unexplained jump,2011-04-15,close moved 20.1% (to 41.2)
 NSE KANORICHEM (adjusted),warn,unexplained jump,2011-04-18,close moved 20.0% (to 49.45)
-NSE KAPSTON (adjusted),warn,unexplained jump,2023-01-04,close moved 20.0% (to 54.1)
+NSE KAPSTON (adjusted),warn,unexplained jump,2020-04-22,close moved 20.0% (to 6.08)
+NSE KAPSTON (adjusted),warn,unexplained jump,2023-01-04,close moved 20.0% (to 10.82)
 NSE KAUSHALYA (adjusted),warn,unexplained jump,2008-07-10,close moved 20.1% (to 27.8)
 NSE KAUSHALYA (adjusted),warn,unexplained jump,2009-05-18,close moved 20.2% (to 12.8)
 NSE KAUSHALYA (adjusted),warn,unexplained jump,2009-05-20,close moved 20.2% (to 16.65)

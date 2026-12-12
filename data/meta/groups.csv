@@ -29,7 +29,7 @@ industry,compressors-pumps-and-diesel-engines,"Compressors, Pumps & Diesel Engin
 industry,computers-software-and-consulting,Computers - Software & Consulting,Information Technology,56,False,2007-02-15,2026-12-11
 industry,computers-hardware-and-equipments,Computers Hardware & Equipments,Information Technology,9,False,2007-12-13,2026-12-11
 industry,construction-vehicles,Construction Vehicles,Capital Goods,5,False,2007-11-29,2026-12-11
-industry,consulting-services,Consulting Services,Services,5,False,,
+industry,consulting-services,Consulting Services,Services,4,True,,
 industry,consumer-electronics,Consumer Electronics,Consumer Durables,11,False,2007-12-20,2026-12-11
 industry,copper,Copper,Metals & Mining,3,True,2026-09-29,2026-12-11
 industry,cycles,Cycles,Consumer Durables,1,True,,
@@ -87,7 +87,7 @@ industry,it-enabled-services,IT Enabled Services,Information Technology,62,False
 industry,industrial-gases,Industrial Gases,Chemicals,5,False,2025-03-06,2026-12-11
 industry,industrial-minerals,Industrial Minerals,Metals & Mining,9,False,2008-04-21,2026-12-11
 industry,industrial-products,Industrial Products,Capital Goods,83,False,2007-02-15,2026-12-11
-industry,insurance-distributors,Insurance Distributors,Financial Services,1,True,,
+industry,insurance-distributors,Insurance Distributors,Financial Services,2,True,,
 industry,integrated-power-utilities,Integrated Power Utilities,Power,7,False,2007-02-15,2026-12-11
 industry,internet-and-catalogue-retail,Internet & Catalogue Retail,Consumer Services,5,False,2017-11-06,2026-12-11
 industry,investment-company,Investment Company,Financial Services,37,False,2007-12-04,2026-12-11
@@ -102,7 +102,7 @@ industry,logistics-solution-provider,Logistics Solution Provider,Services,39,Fal
 industry,lubricants,Lubricants,"Oil, Gas & Consumable Fuels",7,False,2014-07-18,2026-12-11
 industry,meat-products-including-poultry,Meat Products including Poultry,Fast Moving Consumer Goods,3,True,2023-08-16,2026-12-11
 industry,media-and-entertainment,Media & Entertainment,"Media, Entertainment & Publication",13,False,2007-02-15,2026-12-11
-industry,medical-equipment-and-supplies,Medical Equipment & Supplies,Healthcare,8,False,2022-01-07,2026-12-11
+industry,medical-equipment-and-supplies,Medical Equipment & Supplies,Healthcare,9,False,2022-01-07,2026-12-11
 industry,microfinance-institutions,Microfinance Institutions,Financial Services,5,False,2019-11-01,2026-12-11
 industry,non-banking-financial-company-nbfc,Non Banking Financial Company (NBFC),Financial Services,75,False,2007-02-15,2026-12-11
 industry,offshore-support-solution-drilling,Offshore Support Solution Drilling,"Oil, Gas & Consumable Fuels",6,False,2009-08-26,2026-12-11
@@ -201,16 +201,16 @@ sector,consumer-durables,Consumer Durables,,157,False,2007-02-15,2026-12-11
 sector,consumer-services,Consumer Services,,132,False,2007-02-15,2026-12-11
 sector,diversified,Diversified,,9,False,2007-05-29,2026-12-11
 sector,fast-moving-consumer-goods,Fast Moving Consumer Goods,,176,False,2007-02-15,2026-12-11
-sector,financial-services,Financial Services,,296,False,2007-02-15,2026-12-11
+sector,financial-services,Financial Services,,297,False,2007-02-15,2026-12-11
 sector,forest-materials,Forest Materials,,28,False,2007-11-06,2026-12-11
-sector,healthcare,Healthcare,,185,False,2007-02-15,2026-12-11
+sector,healthcare,Healthcare,,186,False,2007-02-15,2026-12-11
 sector,information-technology,Information Technology,,145,False,2007-02-15,2026-12-11
 sector,media-entertainment-and-publication,"Media, Entertainment & Publication",,59,False,2007-02-15,2026-12-11
 sector,metals-and-mining,Metals & Mining,,63,False,2007-02-15,2026-12-11
 sector,oil-gas-and-consumable-fuels,"Oil, Gas & Consumable Fuels",,47,False,2007-02-15,2026-12-11
 sector,power,Power,,36,False,2007-02-15,2026-12-11
 sector,realty,Realty,,96,False,2007-02-15,2026-12-11
-sector,services,Services,,152,False,2007-02-15,2026-12-11
+sector,services,Services,,151,False,2007-02-15,2026-12-11
 sector,telecommunication,Telecommunication,,30,False,2007-02-15,2026-12-11
 sector,textiles,Textiles,,148,False,2007-02-15,2026-12-11
 sector,utilities,Utilities,,13,False,2021-09-28,2026-12-11
@@ -263,7 +263,7 @@ theme,it-hardware,IT Hardware,,10,False,2007-12-13,2026-12-11
 theme,it-services,IT Services,,108,False,2007-02-15,2026-12-11
 theme,industrial-gases,Industrial Gases,,4,True,2025-03-06,2026-12-11
 theme,industrial-machinery,Industrial Machinery,,218,False,2007-02-15,2026-12-11
-theme,insurance,Insurance,,13,False,2017-11-15,2026-12-11
+theme,insurance,Insurance,,14,False,2017-11-15,2026-12-11
 theme,leather-and-footwear,Leather & Footwear,,13,False,2007-02-15,2026-12-11
 theme,logistics,Logistics,,44,False,2007-02-15,2026-12-11
 theme,lubricants,Lubricants,,7,False,2014-07-18,2026-12-11

@@ -10,7 +10,7 @@ industry,aluminium-copper-and-zinc-products,"Aluminium, Copper & Zinc Products",
 industry,amusement-parks-other-recreation,Amusement Parks/ Other Recreation,Consumer Services,4,True,2015-05-20,2026-12-16
 industry,animal-feed,Animal Feed,Fast Moving Consumer Goods,6,False,2022-02-10,2026-12-16
 industry,asset-management-company,Asset Management Company,Financial Services,10,False,2020-11-23,2026-12-16
-industry,auto-components-and-equipments,Auto Components & Equipments,Automobile and Auto Components,103,False,2007-02-15,2026-12-16
+industry,auto-components-and-equipments,Auto Components & Equipments,Automobile and Auto Components,104,False,2007-02-15,2026-12-16
 industry,auto-dealer,Auto Dealer,Automobile and Auto Components,3,True,,
 industry,biotechnology,Biotechnology,Healthcare,4,True,,
 industry,breweries-and-distilleries,Breweries & Distilleries,Fast Moving Consumer Goods,15,False,2009-06-11,2026-12-16
@@ -86,7 +86,7 @@ industry,housing-finance-company,Housing Finance Company,Financial Services,15,F
 industry,it-enabled-services,IT Enabled Services,Information Technology,62,False,2007-02-15,2026-12-16
 industry,industrial-gases,Industrial Gases,Chemicals,5,False,2025-03-06,2026-12-16
 industry,industrial-minerals,Industrial Minerals,Metals & Mining,9,False,2008-04-21,2026-12-16
-industry,industrial-products,Industrial Products,Capital Goods,83,False,2007-02-15,2026-12-16
+industry,industrial-products,Industrial Products,Capital Goods,84,False,2007-02-15,2026-12-16
 industry,insurance-distributors,Insurance Distributors,Financial Services,2,True,,
 industry,integrated-power-utilities,Integrated Power Utilities,Power,7,False,2007-02-15,2026-12-16
 industry,internet-and-catalogue-retail,Internet & Catalogue Retail,Consumer Services,5,False,2017-11-06,2026-12-16
@@ -186,14 +186,14 @@ industry,trading-metals,Trading - Metals,Metals & Mining,6,False,2025-12-11,2026
 industry,trading-minerals,Trading - Minerals,Metals & Mining,2,True,,
 industry,trading-textile-products,Trading - Textile Products,Textiles,5,False,,
 industry,transport-related-services,Transport Related Services,Services,2,True,,
-industry,tyres-and-rubber-products,Tyres & Rubber Products,Automobile and Auto Components,9,False,2007-11-05,2026-12-16
+industry,tyres-and-rubber-products,Tyres & Rubber Products,Automobile and Auto Components,10,False,2007-11-05,2026-12-16
 industry,waste-management,Waste Management,Utilities,6,False,2023-12-13,2026-12-16
 industry,water-supply-and-management,Water Supply & Management,Utilities,6,False,2023-06-16,2026-12-16
 industry,web-based-media-and-service,Web based media and service,"Media, Entertainment & Publication",1,True,,
 industry,wellness,Wellness,Consumer Services,1,True,,
 industry,zinc,Zinc,Metals & Mining,1,True,,
-sector,automobile-and-auto-components,Automobile and Auto Components,,130,False,2007-02-15,2026-12-16
-sector,capital-goods,Capital Goods,,416,False,2007-02-15,2026-12-16
+sector,automobile-and-auto-components,Automobile and Auto Components,,132,False,2007-02-15,2026-12-16
+sector,capital-goods,Capital Goods,,417,False,2007-02-15,2026-12-16
 sector,chemicals,Chemicals,,190,False,2007-02-15,2026-12-16
 sector,construction,Construction,,95,False,2007-02-15,2026-12-16
 sector,construction-materials,Construction Materials,,38,False,2007-02-15,2026-12-16

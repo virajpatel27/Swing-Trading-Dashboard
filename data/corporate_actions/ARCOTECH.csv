@@ -1,0 +1,6 @@
+ex_date,type,ratio,factor,amount,method,status,subject,source
+2014-09-11,dividend,,,1,,before our data,Annual General Meeting / Dividend - Re 1/- Per Share,NSE
+2015-09-16,dividend,,,1,,before our data,Annual General Meeting/ Dividend - Re 1/- Per Share,NSE
+2016-09-19,dividend,,,1.5,,before our data,Annual General Meeting/Dividend - Rs 1.50 Per Share,NSE
+2017-06-22,split,FV 10->2,0.2,,,before our data,Face Value Split From Rs 10/- Per Share To Rs 2/- Per Share,NSE
+2017-09-21,dividend,,,0.3,,before our data,Annual General Meeting/ Dividend - Re 0.30 Per Share,NSE

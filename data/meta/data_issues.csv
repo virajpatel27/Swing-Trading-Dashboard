@@ -62,7 +62,7 @@ NSE ANDREWYU,warn,missing dates,2023-10-26,"696 trading days without a row (firs
 NSE ANIKINDS,warn,missing dates,2008-06-03,"98 trading days without a row (first 2008-06-03, last 2017-07-10)"
 NSE ANKITMETAL,warn,missing dates,2013-03-22,"375 trading days without a row (first 2013-03-22, last 2026-11-04)"
 NSE ANSALAPI,warn,missing dates,2022-12-13,"223 trading days without a row (first 2022-12-13, last 2026-06-25)"
-NSE ANSALBU,warn,missing dates,2026-08-19,"2 trading days without a row (first 2026-08-19, last 2026-11-08)"
+NSE ANSALBU,warn,missing dates,2026-08-19,"3 trading days without a row (first 2026-08-19, last 2026-12-17)"
 NSE ANTGRAPHIC,warn,missing dates,2009-05-18,"374 trading days without a row (first 2009-05-18, last 2021-12-10)"
 NSE APARINDS,warn,missing dates,2009-05-18,"1 trading days without a row (first 2009-05-18, last 2009-05-18)"
 NSE APCOTEXIND,warn,missing dates,2007-02-22,"59 trading days without a row (first 2007-02-22, last 2012-04-28)"
@@ -599,7 +599,7 @@ NSE NCLIND,warn,missing dates,2009-05-18,"1 trading days without a row (first 20
 NSE NDGL,warn,missing dates,2016-12-22,"36 trading days without a row (first 2016-12-22, last 2020-10-06)"
 NSE NDLVENTURE,warn,missing dates,2009-05-18,"2 trading days without a row (first 2009-05-18, last 2012-09-08)"
 NSE NDRAUTO,warn,missing dates,2023-07-14,"5 trading days without a row (first 2023-07-14, last 2023-07-21)"
-NSE NEAGI,warn,missing dates,2026-04-23,"46 trading days without a row (first 2026-04-23, last 2026-12-10)"
+NSE NEAGI,warn,missing dates,2026-04-23,"47 trading days without a row (first 2026-04-23, last 2026-12-17)"
 NSE NECCLTD,warn,missing dates,2016-05-09,"2 trading days without a row (first 2016-05-09, last 2016-06-23)"
 NSE NELCAST,warn,missing dates,2009-05-18,"1 trading days without a row (first 2009-05-18, last 2009-05-18)"
 NSE NELCO,warn,missing dates,2009-05-18,"1 trading days without a row (first 2009-05-18, last 2009-05-18)"
@@ -3451,3 +3451,4 @@ NSE DVL,warn,corporate action not seen in prices,2021-08-05,bonus 1:2: no matchi
 NSE GULFPETRO,warn,corporate action not seen in prices,2013-07-09,bonus 23:19: no matching price change near the ex-date
 NSE ORIENTPPR,warn,corporate action without factor,2007-06-08,rights: rights without issue price
 NSE PRAXIS,warn,corporate action without factor,2026-11-18,rights: rights without issue price
+NSE RHETAN,warn,close differs from BSE,2026-12-18,"NSE 11.73, BSE 11.34 (-3.32 %)"

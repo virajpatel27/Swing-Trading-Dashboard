@@ -49,7 +49,7 @@ industry,dredging,Dredging,Services,2,True,,
 industry,dyes-and-pigments,Dyes And Pigments,Chemicals,12,False,2014-09-04,2026-12-18
 industry,e-learning,E-Learning,Consumer Services,6,False,2025-11-14,2026-12-18
 industry,e-retail-e-commerce,E-Retail/ E-Commerce,Consumer Services,11,False,2021-09-08,2026-12-18
-industry,edible-oil,Edible Oil,Fast Moving Consumer Goods,11,False,2010-07-13,2026-12-18
+industry,edible-oil,Edible Oil,Fast Moving Consumer Goods,12,False,2010-07-13,2026-12-18
 industry,education,Education,Consumer Services,15,False,2011-02-01,2026-12-18
 industry,electrodes-and-refractories,Electrodes & Refractories,Capital Goods,9,False,2017-05-02,2026-12-18
 industry,electronic-media,Electronic Media,"Media, Entertainment & Publication",4,True,,
@@ -175,7 +175,7 @@ industry,telecom-cellular-and-fixed-line-services,Telecom - Cellular & Fixed lin
 industry,telecom-equipment-and-accessories,Telecom - Equipment & Accessories,Telecommunication,10,False,2007-02-15,2026-12-18
 industry,telecom-infrastructure,Telecom - Infrastructure,Telecommunication,7,False,2015-03-03,2026-12-18
 industry,textile-trading,Textile Trading,Textiles,1,True,,
-industry,tour-travel-related-services,"Tour, Travel Related Services",Consumer Services,8,False,2020-08-17,2026-12-18
+industry,tour-travel-related-services,"Tour, Travel Related Services",Consumer Services,9,False,2020-08-17,2026-12-18
 industry,tractors,Tractors,Capital Goods,3,True,2025-02-17,2026-12-18
 industry,trading-and-distributors,Trading & Distributors,Services,33,False,2007-12-17,2026-12-18
 industry,trading-auto-components,Trading - Auto Components,Automobile and Auto Components,2,True,,
@@ -198,9 +198,9 @@ sector,chemicals,Chemicals,,190,False,2007-02-15,2026-12-18
 sector,construction,Construction,,95,False,2007-02-15,2026-12-18
 sector,construction-materials,Construction Materials,,38,False,2007-02-15,2026-12-18
 sector,consumer-durables,Consumer Durables,,158,False,2007-02-15,2026-12-18
-sector,consumer-services,Consumer Services,,132,False,2007-02-15,2026-12-18
+sector,consumer-services,Consumer Services,,133,False,2007-02-15,2026-12-18
 sector,diversified,Diversified,,9,False,2007-05-29,2026-12-18
-sector,fast-moving-consumer-goods,Fast Moving Consumer Goods,,176,False,2007-02-15,2026-12-18
+sector,fast-moving-consumer-goods,Fast Moving Consumer Goods,,177,False,2007-02-15,2026-12-18
 sector,financial-services,Financial Services,,299,False,2007-02-15,2026-12-18
 sector,forest-materials,Forest Materials,,28,False,2007-11-06,2026-12-18
 sector,healthcare,Healthcare,,186,False,2007-02-15,2026-12-18

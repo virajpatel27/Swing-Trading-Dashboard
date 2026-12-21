@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-18 12:01",
+ "checked_at": "2026-12-21 12:02",
  "instruments": 8331,
  "by_group": {
   "delivery NSE": 2673,
@@ -8,8 +8,8 @@
   "stock NSE": 2690,
   "stock-adjusted NSE": 2690
  },
- "rows": 20099316,
- "newest_date": "2026-12-18",
+ "rows": 20107228,
+ "newest_date": "2026-12-21",
  "errors": 0,
- "warnings": 3453
+ "warnings": 3454
 }

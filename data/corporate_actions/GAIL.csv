@@ -42,4 +42,4 @@ ex_date,type,ratio,factor,amount,method,status,subject,source
 2025-08-04,dividend,,1,1,dividends not adjusted (ADJUST_DIVIDENDS=false),no change,Dividend - Re 1 Per Share,NSE
 2026-02-05,dividend,,1,5,dividends not adjusted (ADJUST_DIVIDENDS=false),no change,Interim Dividend - Rs 5 Per Share,NSE
 2026-09-02,dividend,,1,0.5,dividends not adjusted (ADJUST_DIVIDENDS=false),no change,Dividend - Re 0.50 Per Share,NSE
-2026-12-22,dividend,,,5,,future,Interim Dividend - Rs 5 Per Share,NSE
+2026-12-22,dividend,,1,5,dividends not adjusted (ADJUST_DIVIDENDS=false),no change,Interim Dividend - Rs 5 Per Share,NSE

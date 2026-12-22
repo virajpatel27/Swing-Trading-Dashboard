@@ -18,7 +18,7 @@ industry,business-process-outsourcing-bpo-knowledge-process-outsourcing-kpo,Busi
 industry,cables-electricals,Cables - Electricals,Capital Goods,14,False,2007-02-19,2026-12-22
 industry,carbon-black,Carbon Black,Chemicals,1,True,,
 industry,castings-and-forgings,Castings & Forgings,Capital Goods,11,False,2017-08-08,2026-12-22
-industry,cement-and-cement-products,Cement & Cement Products,Construction Materials,34,False,2007-02-15,2026-12-22
+industry,cement-and-cement-products,Cement & Cement Products,Construction Materials,35,False,2007-02-15,2026-12-22
 industry,ceramics,Ceramics,Consumer Durables,9,False,2016-01-01,2026-12-22
 industry,cigarettes-and-tobacco-products,Cigarettes & Tobacco Products,Fast Moving Consumer Goods,3,True,,
 industry,civil-construction,Civil Construction,Construction,95,False,2007-02-15,2026-12-22
@@ -196,7 +196,7 @@ sector,automobile-and-auto-components,Automobile and Auto Components,,132,False,
 sector,capital-goods,Capital Goods,,417,False,2007-02-15,2026-12-22
 sector,chemicals,Chemicals,,190,False,2007-02-15,2026-12-22
 sector,construction,Construction,,95,False,2007-02-15,2026-12-22
-sector,construction-materials,Construction Materials,,38,False,2007-02-15,2026-12-22
+sector,construction-materials,Construction Materials,,39,False,2007-02-15,2026-12-22
 sector,consumer-durables,Consumer Durables,,158,False,2007-02-15,2026-12-22
 sector,consumer-services,Consumer Services,,133,False,2007-02-15,2026-12-22
 sector,diversified,Diversified,,9,False,2007-05-29,2026-12-22

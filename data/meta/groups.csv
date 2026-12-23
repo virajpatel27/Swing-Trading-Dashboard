@@ -103,7 +103,7 @@ industry,lubricants,Lubricants,"Oil, Gas & Consumable Fuels",7,False,2014-07-18,
 industry,meat-products-including-poultry,Meat Products including Poultry,Fast Moving Consumer Goods,3,True,2023-08-16,2026-12-23
 industry,media-and-entertainment,Media & Entertainment,"Media, Entertainment & Publication",13,False,2007-02-15,2026-12-23
 industry,medical-equipment-and-supplies,Medical Equipment & Supplies,Healthcare,9,False,2022-01-07,2026-12-23
-industry,microfinance-institutions,Microfinance Institutions,Financial Services,5,False,2019-11-01,2026-12-23
+industry,microfinance-institutions,Microfinance Institutions,Financial Services,6,False,2019-11-01,2026-12-23
 industry,non-banking-financial-company-nbfc,Non Banking Financial Company (NBFC),Financial Services,75,False,2007-02-15,2026-12-23
 industry,offshore-support-solution-drilling,Offshore Support Solution Drilling,"Oil, Gas & Consumable Fuels",6,False,2009-08-26,2026-12-23
 industry,oil-equipment-and-services,Oil Equipment & Services,"Oil, Gas & Consumable Fuels",2,True,,
@@ -127,7 +127,7 @@ industry,packaging,Packaging,Capital Goods,35,False,2010-01-27,2026-12-23
 industry,paints,Paints,Consumer Durables,8,False,2008-01-24,2026-12-23
 industry,paper-and-paper-products,Paper & Paper Products,Forest Materials,26,False,2007-11-06,2026-12-23
 industry,passenger-cars-and-utility-vehicles,Passenger Cars & Utility Vehicles,Automobile and Auto Components,7,False,2007-02-15,2026-12-23
-industry,personal-care,Personal Care,Fast Moving Consumer Goods,10,False,2008-01-02,2026-12-23
+industry,personal-care,Personal Care,Fast Moving Consumer Goods,11,False,2008-01-02,2026-12-23
 industry,pesticides-and-agrochemicals,Pesticides & Agrochemicals,Chemicals,24,False,2010-01-11,2026-12-23
 industry,petrochemicals,Petrochemicals,Chemicals,9,False,2014-05-23,2026-12-23
 industry,pharmaceuticals,Pharmaceuticals,Healthcare,131,False,2007-02-15,2026-12-23
@@ -200,8 +200,8 @@ sector,construction-materials,Construction Materials,,39,False,2007-02-15,2026-1
 sector,consumer-durables,Consumer Durables,,158,False,2007-02-15,2026-12-23
 sector,consumer-services,Consumer Services,,133,False,2007-02-15,2026-12-23
 sector,diversified,Diversified,,9,False,2007-05-29,2026-12-23
-sector,fast-moving-consumer-goods,Fast Moving Consumer Goods,,177,False,2007-02-15,2026-12-23
-sector,financial-services,Financial Services,,299,False,2007-02-15,2026-12-23
+sector,fast-moving-consumer-goods,Fast Moving Consumer Goods,,178,False,2007-02-15,2026-12-23
+sector,financial-services,Financial Services,,300,False,2007-02-15,2026-12-23
 sector,forest-materials,Forest Materials,,29,False,2007-11-06,2026-12-23
 sector,healthcare,Healthcare,,186,False,2007-02-15,2026-12-23
 sector,information-technology,Information Technology,,145,False,2007-02-15,2026-12-23

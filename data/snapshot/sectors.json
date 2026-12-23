@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23 11:58",
+ "generated_at": "2026-12-23 18:27",
  "disclaimer": "Educational purpose only, not investment advice.",
  "levels": "NSE classification: sector -> industry -> stocks",
  "sectors": [
@@ -510,15 +510,15 @@
   },
   {
    "sector": "Fast Moving Consumer Goods",
-   "stocks": 177,
-   "chg_1d": 0.1,
-   "chg_1w": -2.06,
+   "stocks": 178,
+   "chg_1d": 0.11,
+   "chg_1w": -2.04,
    "chg_1m": -2.13,
    "chg_3m": -7.94,
    "chg_6m": -10.84,
    "chg_1y": -12.62,
-   "pct_above_ema50": 26.6,
-   "pct_above_ema200": 24.3,
+   "pct_above_ema50": 26.4,
+   "pct_above_ema200": 24.2,
    "avg_rs_rating": 47.8,
    "industries": [
     {
@@ -629,15 +629,15 @@
     },
     {
      "industry": "Personal Products",
-     "stocks": 10,
-     "chg_1d": 0.16,
-     "chg_1w": -3.12,
+     "stocks": 11,
+     "chg_1d": 0.72,
+     "chg_1w": -2.31,
      "chg_1m": -3.95,
      "chg_3m": -0.47,
      "chg_6m": -8.46,
      "chg_1y": -23.57,
-     "pct_above_ema50": 40.0,
-     "pct_above_ema200": 20.0,
+     "pct_above_ema50": 36.4,
+     "pct_above_ema200": 18.2,
      "avg_rs_rating": 51.0,
      "constituents": [
       "CUPID",
@@ -649,7 +649,8 @@
       "BAJAJCON",
       "JHS",
       "COLPAL",
-      "PGHH"
+      "PGHH",
+      "SWARA"
      ],
      "momentum": 0.65,
      "momentum_rank": 4

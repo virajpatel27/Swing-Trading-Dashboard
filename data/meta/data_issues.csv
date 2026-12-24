@@ -893,7 +893,7 @@ NSE TERAI,warn,missing dates,2026-08-19,"8 trading days without a row (first 202
 NSE TFL,warn,missing dates,2008-12-01,"440 trading days without a row (first 2008-12-01, last 2021-05-12)"
 NSE TGBHOTELS,warn,missing dates,2009-05-18,"5 trading days without a row (first 2009-05-18, last 2020-05-27)"
 NSE THACKER,warn,missing dates,2026-05-06,"22 trading days without a row (first 2026-05-06, last 2026-12-14)"
-NSE THAKDEV,warn,missing dates,2026-05-12,"27 trading days without a row (first 2026-05-12, last 2026-11-20)"
+NSE THAKDEV,warn,missing dates,2026-05-12,"28 trading days without a row (first 2026-05-12, last 2026-12-23)"
 NSE THANGAMAYL,warn,missing dates,2015-05-04,"5 trading days without a row (first 2015-05-04, last 2016-05-02)"
 NSE THEJO,warn,missing dates,2013-01-17,"1151 trading days without a row (first 2013-01-17, last 2023-05-03)"
 NSE THEMISMED,warn,missing dates,2007-04-09,"219 trading days without a row (first 2007-04-09, last 2019-05-23)"
@@ -945,7 +945,7 @@ NSE UNIVASTU,warn,missing dates,2017-08-30,"479 trading days without a row (firs
 NSE UNIVCABLES,warn,missing dates,2008-12-23,"102 trading days without a row (first 2008-12-23, last 2015-11-26)"
 NSE UNIVPHOTO,warn,missing dates,2026-11-08,"1 trading days without a row (first 2026-11-08, last 2026-11-08)"
 NSE UNOMINDA,warn,missing dates,2007-02-27,"41 trading days without a row (first 2007-02-27, last 2014-02-17)"
-NSE UPHOT,warn,missing dates,2026-08-19,"32 trading days without a row (first 2026-08-19, last 2026-12-18)"
+NSE UPHOT,warn,missing dates,2026-08-19,"33 trading days without a row (first 2026-08-19, last 2026-12-23)"
 NSE URAVIDEF,warn,missing dates,2018-04-10,"889 trading days without a row (first 2018-04-10, last 2024-11-14)"
 NSE UTTAMSUGAR,warn,missing dates,2009-05-18,"29 trading days without a row (first 2009-05-18, last 2014-01-10)"
 NSE V2RETAIL,warn,missing dates,2009-05-18,"15 trading days without a row (first 2009-05-18, last 2014-02-04)"
@@ -3453,3 +3453,4 @@ NSE DVL,warn,corporate action not seen in prices,2021-08-05,bonus 1:2: no matchi
 NSE GULFPETRO,warn,corporate action not seen in prices,2013-07-09,bonus 23:19: no matching price change near the ex-date
 NSE ORIENTPPR,warn,corporate action without factor,2007-06-08,rights: rights without issue price
 NSE PRAXIS,warn,corporate action without factor,2026-11-18,rights: rights without issue price
+NSE PERNIASPOP,warn,close differs from BSE,2026-12-24,"NSE 475.15, BSE 500.45 (+5.32 %)"

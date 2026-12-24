@@ -1,5 +1,4 @@
 symbol,date,purpose
-OSIAHYPER,2026-12-16,Financial Results
 ANSALAPI,2026-12-18,Financial Results
 NAGAFERT,2026-12-19,Financial Results
 TRAVELPLUS,2026-12-21,Financial Results
@@ -12,12 +11,17 @@ MEHTAHITEC,2026-12-25,Financial Results/Other business matters
 VIVIMEDLAB,2026-12-28,Financial Results
 MILEGEARS,2026-12-30,Financial Results/Other business matters
 PRISMOYO,2027-01-07,Financial Results
+CRAMC,2027-01-11,Financial Results
 GMBREW,2027-01-12,Financial Results
 HCLTECH,2027-01-12,Financial Results/Dividend
 TCS,2027-01-12,Financial Results/Dividend
 ICICIGI,2027-01-13,Financial Results
+ICICILIFE,2027-01-13,Financial Results
 INFY,2027-01-13,Financial Results
 TATATECH,2027-01-13,Financial Results
+ANGELONE,2027-01-14,Financial Results
+CEATLTD,2027-01-14,Financial Results/Other business matters
+HDFCAMC,2027-01-14,Financial Results
 AXISBANK,2027-01-16,Financial Results
 HDFCBANK,2027-01-16,Financial Results
 ICICIBANK,2027-01-16,Financial Results
@@ -25,6 +29,7 @@ INDIACEM,2027-01-16,Financial Results/Other business matters
 ULTRACEMCO,2027-01-18,Financial Results
 LTTS,2027-01-19,Financial Results
 DRREDDY,2027-01-21,Financial Results
+MANKIND,2027-01-21,Financial Results
 UTIAMC,2027-01-21,Financial Results/Other business matters
 CIPLA,2027-01-22,Financial Results
 COFORGE,2027-01-22,Financial Results
@@ -38,8 +43,10 @@ TTKPRESTIG,2027-01-28,Financial Results
 BBL,2027-01-29,Financial Results
 DABUR,2027-01-29,Financial Results
 NESTLEIND,2027-01-29,Financial Results
+LALPATHLAB,2027-02-02,Financial Results/Other business matters
 M&M,2027-02-02,Financial Results/Other business matters
 BOSCHLTD,2027-02-03,Financial Results/Other business matters
+FRACTAL,2027-02-03,Financial Results
 TVTODAY,2027-02-05,Financial Results
 MINDTECK,2027-02-10,Financial Results/Other business matters
 HINDALCO,2027-02-12,Financial Results

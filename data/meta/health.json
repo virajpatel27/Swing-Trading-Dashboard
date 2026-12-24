@@ -1,15 +1,15 @@
 {
- "checked_at": "2026-12-23 12:00",
- "instruments": 8340,
+ "checked_at": "2026-12-24 12:03",
+ "instruments": 8352,
  "by_group": {
-  "delivery NSE": 2678,
+  "delivery NSE": 2682,
   "index BSE": 139,
   "index NSE": 139,
-  "stock NSE": 2692,
-  "stock-adjusted NSE": 2692
+  "stock NSE": 2696,
+  "stock-adjusted NSE": 2696
  },
- "rows": 20123011,
- "newest_date": "2026-12-23",
+ "rows": 20130889,
+ "newest_date": "2026-12-24",
  "errors": 0,
- "warnings": 3454
+ "warnings": 3455
 }

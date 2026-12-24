@@ -75,7 +75,7 @@ industry,glass-industrial,Glass - Industrial,Capital Goods,3,True,2025-10-28,202
 industry,granites-and-marbles,Granites & Marbles,Consumer Durables,7,False,2023-10-13,2026-12-24
 industry,healthcare-research-analytics-and-technology,"Healthcare Research, Analytics & Technology",Healthcare,7,False,2015-03-20,2026-12-24
 industry,healthcare-service-provider,Healthcare Service Provider,Healthcare,11,False,2017-05-09,2026-12-24
-industry,heavy-electrical-equipment,Heavy Electrical Equipment,Capital Goods,35,False,2007-02-15,2026-12-24
+industry,heavy-electrical-equipment,Heavy Electrical Equipment,Capital Goods,36,False,2007-02-15,2026-12-24
 industry,holding-company,Holding Company,Financial Services,16,False,2007-02-28,2026-12-24
 industry,home-furnishing,Home Furnishing,Consumer Durables,1,True,,
 industry,hospital,Hospital,Healthcare,24,False,2007-12-18,2026-12-24
@@ -176,7 +176,7 @@ industry,telecom-cellular-and-fixed-line-services,Telecom - Cellular & Fixed lin
 industry,telecom-equipment-and-accessories,Telecom - Equipment & Accessories,Telecommunication,10,False,2007-02-15,2026-12-24
 industry,telecom-infrastructure,Telecom - Infrastructure,Telecommunication,7,False,2015-03-03,2026-12-24
 industry,textile-trading,Textile Trading,Textiles,1,True,,
-industry,tour-travel-related-services,"Tour, Travel Related Services",Consumer Services,9,False,2020-08-17,2026-12-24
+industry,tour-travel-related-services,"Tour, Travel Related Services",Consumer Services,10,False,2020-08-17,2026-12-24
 industry,tractors,Tractors,Capital Goods,3,True,2025-02-17,2026-12-24
 industry,trading-and-distributors,Trading & Distributors,Services,33,False,2007-12-17,2026-12-24
 industry,trading-auto-components,Trading - Auto Components,Automobile and Auto Components,2,True,,
@@ -194,12 +194,12 @@ industry,web-based-media-and-service,Web based media and service,"Media, Enterta
 industry,wellness,Wellness,Consumer Services,1,True,,
 industry,zinc,Zinc,Metals & Mining,1,True,,
 sector,automobile-and-auto-components,Automobile and Auto Components,,132,False,2007-02-15,2026-12-24
-sector,capital-goods,Capital Goods,,419,False,2007-02-15,2026-12-24
+sector,capital-goods,Capital Goods,,420,False,2007-02-15,2026-12-24
 sector,chemicals,Chemicals,,191,False,2007-02-15,2026-12-24
 sector,construction,Construction,,95,False,2007-02-15,2026-12-24
 sector,construction-materials,Construction Materials,,39,False,2007-02-15,2026-12-24
 sector,consumer-durables,Consumer Durables,,158,False,2007-02-15,2026-12-24
-sector,consumer-services,Consumer Services,,134,False,2007-02-15,2026-12-24
+sector,consumer-services,Consumer Services,,135,False,2007-02-15,2026-12-24
 sector,diversified,Diversified,,9,False,2007-05-29,2026-12-24
 sector,fast-moving-consumer-goods,Fast Moving Consumer Goods,,179,False,2007-02-15,2026-12-24
 sector,financial-services,Financial Services,,300,False,2007-02-15,2026-12-24

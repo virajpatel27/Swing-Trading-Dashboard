@@ -105,7 +105,7 @@ industry,meat-products-including-poultry,Meat Products including Poultry,Fast Mo
 industry,media-and-entertainment,Media & Entertainment,"Media, Entertainment & Publication",13,False,2007-02-15,2026-12-24
 industry,medical-equipment-and-supplies,Medical Equipment & Supplies,Healthcare,9,False,2022-01-07,2026-12-24
 industry,microfinance-institutions,Microfinance Institutions,Financial Services,6,False,2019-11-01,2026-12-24
-industry,non-banking-financial-company-nbfc,Non Banking Financial Company (NBFC),Financial Services,75,False,2007-02-15,2026-12-24
+industry,non-banking-financial-company-nbfc,Non Banking Financial Company (NBFC),Financial Services,76,False,2007-02-15,2026-12-24
 industry,offshore-support-solution-drilling,Offshore Support Solution Drilling,"Oil, Gas & Consumable Fuels",6,False,2009-08-26,2026-12-24
 industry,oil-equipment-and-services,Oil Equipment & Services,"Oil, Gas & Consumable Fuels",2,True,,
 industry,oil-exploration-and-production,Oil Exploration & Production,"Oil, Gas & Consumable Fuels",7,False,2007-08-08,2026-12-24
@@ -180,7 +180,7 @@ industry,tour-travel-related-services,"Tour, Travel Related Services",Consumer S
 industry,tractors,Tractors,Capital Goods,3,True,2025-02-17,2026-12-24
 industry,trading-and-distributors,Trading & Distributors,Services,33,False,2007-12-17,2026-12-24
 industry,trading-auto-components,Trading - Auto Components,Automobile and Auto Components,2,True,,
-industry,trading-chemicals,Trading - Chemicals,Chemicals,4,True,,
+industry,trading-chemicals,Trading - Chemicals,Chemicals,5,False,,
 industry,trading-coal,Trading - Coal,"Oil, Gas & Consumable Fuels",1,True,,
 industry,trading-gas,Trading - Gas,"Oil, Gas & Consumable Fuels",1,True,,
 industry,trading-metals,Trading - Metals,Metals & Mining,6,False,2025-12-11,2026-12-24
@@ -195,14 +195,14 @@ industry,wellness,Wellness,Consumer Services,1,True,,
 industry,zinc,Zinc,Metals & Mining,1,True,,
 sector,automobile-and-auto-components,Automobile and Auto Components,,132,False,2007-02-15,2026-12-24
 sector,capital-goods,Capital Goods,,420,False,2007-02-15,2026-12-24
-sector,chemicals,Chemicals,,191,False,2007-02-15,2026-12-24
+sector,chemicals,Chemicals,,192,False,2007-02-15,2026-12-24
 sector,construction,Construction,,95,False,2007-02-15,2026-12-24
 sector,construction-materials,Construction Materials,,39,False,2007-02-15,2026-12-24
 sector,consumer-durables,Consumer Durables,,158,False,2007-02-15,2026-12-24
 sector,consumer-services,Consumer Services,,135,False,2007-02-15,2026-12-24
 sector,diversified,Diversified,,9,False,2007-05-29,2026-12-24
 sector,fast-moving-consumer-goods,Fast Moving Consumer Goods,,179,False,2007-02-15,2026-12-24
-sector,financial-services,Financial Services,,300,False,2007-02-15,2026-12-24
+sector,financial-services,Financial Services,,301,False,2007-02-15,2026-12-24
 sector,forest-materials,Forest Materials,,29,False,2007-11-06,2026-12-24
 sector,healthcare,Healthcare,,186,False,2007-02-15,2026-12-24
 sector,information-technology,Information Technology,,145,False,2007-02-15,2026-12-24

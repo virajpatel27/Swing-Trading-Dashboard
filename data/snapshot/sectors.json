@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24 18:25",
+ "generated_at": "2026-12-25 11:55",
  "disclaimer": "Educational purpose only, not investment advice.",
  "levels": "NSE classification: sector -> industry -> stocks",
  "sectors": [
@@ -2372,15 +2372,15 @@
   },
   {
    "sector": "Financial Services",
-   "stocks": 300,
+   "stocks": 301,
    "chg_1d": -0.15,
    "chg_1w": -1.96,
    "chg_1m": -4.24,
    "chg_3m": -9.36,
    "chg_6m": -10.96,
    "chg_1y": -11.86,
-   "pct_above_ema50": 22.0,
-   "pct_above_ema200": 22.0,
+   "pct_above_ema50": 21.9,
+   "pct_above_ema200": 21.9,
    "avg_rs_rating": 48.6,
    "industries": [
     {
@@ -2600,15 +2600,15 @@
     },
     {
      "industry": "Finance",
-     "stocks": 177,
+     "stocks": 178,
      "chg_1d": -0.12,
-     "chg_1w": -2.12,
+     "chg_1w": -2.16,
      "chg_1m": -4.38,
      "chg_3m": -11.53,
      "chg_6m": -12.91,
      "chg_1y": -16.86,
-     "pct_above_ema50": 16.4,
-     "pct_above_ema200": 15.3,
+     "pct_above_ema50": 16.3,
+     "pct_above_ema200": 15.2,
      "avg_rs_rating": 42.5,
      "constituents": [
       "VIJIFIN",
@@ -2786,6 +2786,7 @@
       "THACKER",
       "TOYAMSL",
       "TRANSCOR",
+      "VERITASFIN",
       "VGCL",
       "ZSARACOM"
      ],

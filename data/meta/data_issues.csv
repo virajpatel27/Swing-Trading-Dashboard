@@ -41,7 +41,7 @@ NSE AKASH,warn,missing dates,2017-04-05,"331 trading days without a row (first 2
 NSE AKG,warn,missing dates,2018-10-11,"294 trading days without a row (first 2018-10-11, last 2020-11-26)"
 NSE AKSHOPTFBR,warn,missing dates,2009-05-18,"1 trading days without a row (first 2009-05-18, last 2009-05-18)"
 NSE ALEMBICLTD,warn,missing dates,2009-05-18,"1 trading days without a row (first 2009-05-18, last 2009-05-18)"
-NSE ALFREDHE,warn,missing dates,2026-09-08,"9 trading days without a row (first 2026-09-08, last 2026-12-14)"
+NSE ALFREDHE,warn,missing dates,2026-09-08,"11 trading days without a row (first 2026-09-08, last 2026-12-28)"
 NSE ALICON,warn,missing dates,2007-03-21,"356 trading days without a row (first 2007-03-21, last 2014-04-07)"
 NSE ALKALI,warn,missing dates,2009-05-18,"1 trading days without a row (first 2009-05-18, last 2009-05-18)"
 NSE ALKYLAMINE,warn,missing dates,2008-01-22,"165 trading days without a row (first 2008-01-22, last 2014-02-19)"
@@ -577,7 +577,7 @@ NSE MSL,warn,missing dates,2026-09-24,"3 trading days without a row (first 2026-
 NSE MSPL,warn,missing dates,2009-05-18,"2 trading days without a row (first 2009-05-18, last 2015-11-18)"
 NSE MTEDUCARE,warn,missing dates,2024-09-02,"89 trading days without a row (first 2024-09-02, last 2025-02-28)"
 NSE MUKANDLTD,warn,missing dates,2009-05-18,"1 trading days without a row (first 2009-05-18, last 2009-05-18)"
-NSE MUKESHB,warn,missing dates,2026-08-20,"21 trading days without a row (first 2026-08-20, last 2026-12-11)"
+NSE MUKESHB,warn,missing dates,2026-08-20,"25 trading days without a row (first 2026-08-20, last 2026-12-28)"
 NSE MUKTAARTS,warn,missing dates,2009-05-18,"18 trading days without a row (first 2009-05-18, last 2015-05-29)"
 NSE MUNJALAU,warn,missing dates,2007-06-08,"10 trading days without a row (first 2007-06-08, last 2009-05-18)"
 NSE MURUDCERA,warn,missing dates,2009-05-18,"63 trading days without a row (first 2009-05-18, last 2014-04-07)"
@@ -600,7 +600,7 @@ NSE NCLIND,warn,missing dates,2009-05-18,"1 trading days without a row (first 20
 NSE NDGL,warn,missing dates,2016-12-22,"36 trading days without a row (first 2016-12-22, last 2020-10-06)"
 NSE NDLVENTURE,warn,missing dates,2009-05-18,"2 trading days without a row (first 2009-05-18, last 2012-09-08)"
 NSE NDRAUTO,warn,missing dates,2023-07-14,"5 trading days without a row (first 2023-07-14, last 2023-07-21)"
-NSE NEAGI,warn,missing dates,2026-04-23,"48 trading days without a row (first 2026-04-23, last 2026-12-21)"
+NSE NEAGI,warn,missing dates,2026-04-23,"49 trading days without a row (first 2026-04-23, last 2026-12-28)"
 NSE NECCLTD,warn,missing dates,2016-05-09,"2 trading days without a row (first 2016-05-09, last 2016-06-23)"
 NSE NELCAST,warn,missing dates,2009-05-18,"1 trading days without a row (first 2009-05-18, last 2009-05-18)"
 NSE NELCO,warn,missing dates,2009-05-18,"1 trading days without a row (first 2009-05-18, last 2009-05-18)"
@@ -756,7 +756,7 @@ NSE SAKSOFT,warn,missing dates,2008-01-14,"194 trading days without a row (first
 NSE SAKUMA,warn,missing dates,2009-05-18,"45 trading days without a row (first 2009-05-18, last 2015-02-26)"
 NSE SALONA,warn,missing dates,2016-06-20,"39 trading days without a row (first 2016-06-20, last 2020-09-30)"
 NSE SALSTEEL,warn,missing dates,2009-05-18,"45 trading days without a row (first 2009-05-18, last 2015-09-29)"
-NSE SAMBANDAM,warn,missing dates,2010-08-20,"3202 trading days without a row (first 2010-08-20, last 2026-11-27)"
+NSE SAMBANDAM,warn,missing dates,2010-08-20,"3207 trading days without a row (first 2010-08-20, last 2026-12-28)"
 NSE SAMBHAAV,warn,missing dates,2007-02-13,"594 trading days without a row (first 2007-02-13, last 2016-01-20)"
 NSE SAMPANN,warn,missing dates,2012-08-09,"102 trading days without a row (first 2012-08-09, last 2019-09-25)"
 NSE SANDESH,warn,missing dates,2007-05-25,"143 trading days without a row (first 2007-05-25, last 2014-09-30)"
@@ -765,7 +765,7 @@ NSE SANOFI,warn,missing dates,2009-05-18,"2 trading days without a row (first 20
 NSE SANWARIA,warn,missing dates,2007-02-12,"266 trading days without a row (first 2007-02-12, last 2026-04-30)"
 NSE SARLAPOLY,warn,missing dates,2007-02-22,"391 trading days without a row (first 2007-02-22, last 2014-06-25)"
 NSE SARVESHWAR,warn,missing dates,2018-04-27,"171 trading days without a row (first 2018-04-27, last 2022-10-24)"
-NSE SAYAJIHOTL,warn,missing dates,2012-08-29,"3164 trading days without a row (first 2012-08-29, last 2026-12-18)"
+NSE SAYAJIHOTL,warn,missing dates,2012-08-29,"3166 trading days without a row (first 2012-08-29, last 2026-12-28)"
 NSE SCHAEFFLER,warn,missing dates,2008-07-16,"3 trading days without a row (first 2008-07-16, last 2009-05-18)"
 NSE SECMARK,warn,missing dates,2024-03-02,"5 trading days without a row (first 2024-03-02, last 2026-07-20)"
 NSE SECURKLOUD,warn,missing dates,2014-03-22,"185 trading days without a row (first 2014-03-22, last 2020-09-04)"
@@ -800,7 +800,7 @@ NSE SHRIPISTON,warn,missing dates,2016-12-21,"17 trading days without a row (fir
 NSE SHYAMTEL,warn,missing dates,2009-05-18,"666 trading days without a row (first 2009-05-18, last 2024-03-06)"
 NSE SICAGEN,warn,missing dates,2009-05-18,"1182 trading days without a row (first 2009-05-18, last 2026-04-17)"
 NSE SICALLOG,warn,missing dates,2024-07-01,"123 trading days without a row (first 2024-07-01, last 2026-06-30)"
-NSE SIEL,warn,missing dates,2026-09-17,"8 trading days without a row (first 2026-09-17, last 2026-11-08)"
+NSE SIEL,warn,missing dates,2026-09-17,"10 trading days without a row (first 2026-09-17, last 2026-12-28)"
 NSE SIGMA,warn,missing dates,2020-11-11,"188 trading days without a row (first 2020-11-11, last 2023-05-16)"
 NSE SIGMAADV,warn,missing dates,2009-05-18,"3 trading days without a row (first 2009-05-18, last 2013-12-13)"
 NSE SIKKO,warn,missing dates,2017-05-17,"731 trading days without a row (first 2017-05-17, last 2021-10-20)"
@@ -950,7 +950,7 @@ NSE URAVIDEF,warn,missing dates,2018-04-10,"889 trading days without a row (firs
 NSE UTTAMSUGAR,warn,missing dates,2009-05-18,"29 trading days without a row (first 2009-05-18, last 2014-01-10)"
 NSE V2RETAIL,warn,missing dates,2009-05-18,"15 trading days without a row (first 2009-05-18, last 2014-02-04)"
 NSE VADILALIND,warn,missing dates,2012-01-07,"2 trading days without a row (first 2012-01-07, last 2012-01-16)"
-NSE VADILENT,warn,missing dates,2026-08-18,"5 trading days without a row (first 2026-08-18, last 2026-12-18)"
+NSE VADILENT,warn,missing dates,2026-08-18,"8 trading days without a row (first 2026-08-18, last 2026-12-28)"
 NSE VAIBHAVGBL,warn,missing dates,2009-05-18,"1 trading days without a row (first 2009-05-18, last 2009-05-18)"
 NSE VAISHALI,warn,missing dates,2017-10-13,"310 trading days without a row (first 2017-10-13, last 2019-12-18)"
 NSE VAKRANGEE,warn,missing dates,2009-05-18,"1 trading days without a row (first 2009-05-18, last 2009-05-18)"
@@ -1433,6 +1433,7 @@ NSE BVCL (adjusted),warn,unexplained jump,2010-04-08,close moved 20.1% (to 40.95
 NSE CALSOFT (adjusted),warn,unexplained jump,2008-10-13,close moved 20.0% (to 26.498573458679495)
 NSE CALSOFT (adjusted),warn,unexplained jump,2010-05-13,close moved 20.1% (to 29.214893965894184)
 NSE CALSOFT (adjusted),warn,unexplained jump,2010-05-18,close moved 20.0% (to 34.27187363358111)
+NSE CAMLIN-RE1 (adjusted),warn,unexplained jump,2026-12-29,close moved 50.0% (to 0.03)
 NSE CANBK (adjusted),warn,unexplained jump,2017-10-25,close moved 38.7% (to 87.98)
 NSE CANBK (adjusted),warn,unexplained jump,2020-03-23,close moved 20.9% (to 15.219999999999999)
 NSE CARBORUNIV (adjusted),warn,unexplained jump,2007-05-25,close moved 20.0% (to 86.775)
@@ -3455,4 +3456,4 @@ NSE DVL,warn,corporate action not seen in prices,2021-08-05,bonus 1:2: no matchi
 NSE GULFPETRO,warn,corporate action not seen in prices,2013-07-09,bonus 23:19: no matching price change near the ex-date
 NSE ORIENTPPR,warn,corporate action without factor,2007-06-08,rights: rights without issue price
 NSE PRAXIS,warn,corporate action without factor,2026-11-18,rights: rights without issue price
-NSE KHAZANCHI,warn,close differs from BSE,2026-12-28,"NSE 653.8, BSE 675.4 (+3.30 %)"
+NSE KDDL,warn,close differs from BSE,2026-12-29,"NSE 4408.7, BSE 4639.5 (+5.24 %)"

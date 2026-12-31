@@ -1,7 +1,7 @@
 {
- "date": "2026-12-30",
- "compared": 1391,
- "mismatched": 4,
- "share_pct": 0.29,
+ "date": "2026-12-31",
+ "compared": 1365,
+ "mismatched": 0,
+ "share_pct": 0.0,
  "max_diff_pct": 3.0
 }

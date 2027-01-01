@@ -433,7 +433,6 @@ BUTTERFLY,Butterfly Gandhimathi Appliances Limited,INE295F01017,EQ,2014-04-28,,F
 BVCL,Barak Valley Cements Limited,INE139I01011,EQ,2007-11-23,,False,BVCL
 BYKE,The Byke Hospitality Ltd,INE319B01014,EQ,2015-04-15,,False,BYKE
 CALSOFT,California Software Company Limited,INE526B01014,EQ,2000-06-28,,False,CALSOFT
-CAMLIN-RE1,Camlin Fine Sciences Limited-RE,INE052I20024,BE,2026-12-28,,False,CAMLIN-RE1
 CAMLINFINE,Camlin Fine Sciences Limited,INE052I01032,EQ,2015-01-20,,False,CAMLINFINE
 CAMPUS,Campus Activewear Limited,INE278Y01022,EQ,2022-05-09,,False,CAMPUS
 CAMS,Computer Age Management Services Limited,INE596I01020,EQ,2021-05-07,Financial Services,True,CAMS
@@ -959,7 +958,7 @@ HDFCBANK,HDFC Bank Limited,INE040A01034,EQ,1995-11-08,Financial Services,True,HD
 HDFCLIFE,HDFC Life Insurance Company Limited,INE795G01014,EQ,2017-11-17,Financial Services,True,HDFCLIFE
 HDFIRE,HD Fire Protect Limited,INE18AK01028,EQ,2026-10-21,,False,HDFIRE
 HDIL,Housing Development and Infrastructure Limited,INE191I01012,BZ,2007-07-24,,False,HDIL
-HEADSUP,Heads UP Ventures Limited,INE759V01019,EQ,2016-12-14,,False,HEADSUP
+HEADSUP,Heads UP Ventures Limited,INE759V01019,BZ,2016-12-14,,False,HEADSUP
 HEALTHX,Health X Platform Limited,INE019J01013,EQ,2010-10-05,,False,HEALTHX
 HECPROJECT,HEC Infra Projects Limited,INE558R01013,EQ,2021-12-30,,False,HECPROJECT
 HEGAM,HEG Advanced Materials Limited,INE545A01024,EQ,1995-05-10,,False,HEGAM
@@ -2548,7 +2547,7 @@ VGCL,Vibrant Global Capital Limited,INE761Q01015,EQ,2026-08-17,,False,VGCL
 VGL,VARVEE GLOBAL LIMITED,INE273D01035,EQ,2006-11-21,,False,VGL
 VGUARD,V-Guard Industries Limited,INE951I01027,EQ,2008-03-13,,False,VGUARD
 VHL,Vardhman Holdings Limited,INE701A01023,EQ,2005-06-30,,False,VHL
-VHLTD,Viceroy Hotels Limited,INE048C01025,BE,2024-04-03,,False,VHLTD
+VHLTD,Viceroy Hotels Limited,INE048C01025,EQ,2024-04-03,,False,VHLTD
 VIDHIING,Vidhi Specialty Food Ingredients Limited,INE632C01026,EQ,2016-03-02,,False,VIDHIING
 VIDYAWIRES,Vidya Wires Limited,INE14UN01029,EQ,2025-12-10,,False,VIDYAWIRES
 VIJAYA,Vijaya Diagnostic Centre Limited,INE043W01024,EQ,2021-09-14,Healthcare,True,VIJAYA
